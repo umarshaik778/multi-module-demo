@@ -1,0 +1,19 @@
+# Maven
+target/
+.mvn/
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if any)
+node_modules/
+
+# Environment files
+.env
